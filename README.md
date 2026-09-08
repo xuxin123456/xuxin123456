@@ -1,15 +1,16 @@
 # 吕绪鑫 / Xuxin Lü
 
-**Python Backend Engineer · Enterprise AI Application Engineer**
+**Enterprise Application Backend Engineer · AI Engineering Practitioner**
 
-I build reliable backend services and bring LLM capabilities into real business workflows.
+I build reliable enterprise backend systems and bring AI capabilities into real business workflows.
 
 ## About
 
-- 5+ years in technology, including 3+ years developing enterprise Python backends
-- Experience with multi-tenant SaaS, workflow systems, data permissions, and third-party integrations
+- 5+ years in technology, including 3+ years developing large enterprise HCM SaaS systems
+- Python backend experience with complex workflows, data permissions, multi-tenant contexts, and third-party integrations
+- Cross-stack delivery experience with AngularJS, Vue 3, TypeScript, metadata-driven UI, and backend APIs
 - Enterprise AI experience covering assistants, intelligent search, tool calling, and job-candidate matching
-- Mathematics background with earlier work in scientific data analysis and GNSS positioning
+- Currently learning HCM NX in real work and expanding into Java/Spring enterprise backend engineering
 
 ## Core Stack
 
@@ -18,6 +19,8 @@ I build reliable backend services and bring LLM capabilities into real business 
 `LLM` · `Agent` · `RAG` · `Tool Calling` · `llama.cpp` · `AMD ROCm` · `GGUF`
 
 `Linux` · `Docker` · `Git` · `AngularJS` · `Angular` · `Vue 3` · `TypeScript`
+
+Current capability expansion: `HCM NX` · `Java` · `Spring` — learning and validating through real project work, not yet presented as a core mastered stack.
 
 ## Featured Project
 
@@ -36,10 +39,11 @@ A local LLM desktop assistant built around an OpenAI-compatible `llama-server` e
 
 ## Engineering Focus
 
+- Reliable enterprise backend systems and end-to-end delivery
 - Deterministic business execution around probabilistic model output
 - Permission-aware enterprise AI and auditable tool use
-- Reproducible local-model deployment and performance evaluation
-- Maintainable knowledge and retrieval pipelines
+- Transferable runtime, transaction, data, messaging, and observability models
+- Direction validation through deliverable projects before specialization
 
 ## Background
 
@@ -48,9 +52,9 @@ Mathematics & scientific computing
               ↓
 Spatial data & GNSS positioning
               ↓
-Enterprise Python backend systems
+Enterprise application backends
               ↓
-Reliable LLM application engineering
+Enterprise backend & AI engineering
 ```
 
 The longer version of this journey is available in [Career Path](docs/career-path.md).
@@ -59,4 +63,4 @@ The longer version of this journey is available in [Career Path](docs/career-pat
 
 - Email: [lyuxuxin@163.com](mailto:lyuxuxin@163.com)
 - Location: Jinan, China
-- Current focus: Python backend development and enterprise AI applications
+- Current focus: HCM NX, Java/Spring engineering migration, and enterprise AI application practice
